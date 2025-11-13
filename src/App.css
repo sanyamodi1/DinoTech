@@ -1,0 +1,23 @@
+* {
+  background-color: #1f1e1e;
+}
+body {
+  overflow-x: hidden;
+  font-family: "Libre Baskerville", serif;
+}
+.lekton {
+  font-family: 'Lekton', sans-serif;
+}
+.lexend{
+  font-family:'Lexend Peta';
+}
+/* For specific cases where you want to use Ledger */
+.ledger-font {
+  font-family: "Ledger", serif;
+}
+*::-webkit-scrollbar {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb{
+  background: #ffffffc8;
+}
